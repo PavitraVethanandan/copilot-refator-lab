@@ -35,5 +35,6 @@ def test_sum_of_squares_accepts_an_iterable():
     assert sum_of_squares(number for number in range(4)) == 14
 
 
+
 def test_sum_of_squares_empty_iterable():
     assert sum_of_squares([]) == 0
